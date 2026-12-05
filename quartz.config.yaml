@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: wylong.github.io/opt-notes
+  baseUrl: wylong-dragon.github.io/opt-notes
   ignorePatterns:
     - private
     - templates
