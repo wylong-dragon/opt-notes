@@ -1,6 +1,8 @@
 ---
-title: Welcome to Quartz
+title: Notes on Optimization
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+## Contents
+
+### 凸优化与分裂算法 
+* [Frank-Wolfe Algorithm](./frank-wolfe.md) for constrained optimization
